@@ -1,0 +1,2 @@
+from vcd_utils.vcd_sample import evolve_vcd_sampling
+evolve_vcd_sampling()
